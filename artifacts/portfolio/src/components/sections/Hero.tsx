@@ -1,10 +1,12 @@
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { Github, Linkedin, Mail, Download, ArrowDown, MapPin, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { profileData } from "@/data/profile";
 import heroBgUrl from "@/assets/hero-bg.png";
 
 export function Hero() {
+  const reduce = useReducedMotion();
+
   return (
     <section 
       className="relative min-h-[100dvh] flex items-center justify-center pt-20 overflow-hidden"
@@ -18,8 +20,8 @@ export function Hero() {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/95 to-background"></div>
         {/* Subtle animated gradient orbs */}
-        <div className="absolute top-[20%] left-[10%] w-[40rem] h-[40rem] bg-primary/10 rounded-full blur-[100px] animate-pulse pointer-events-none"></div>
-        <div className="absolute bottom-[10%] right-[10%] w-[30rem] h-[30rem] bg-accent/10 rounded-full blur-[80px] animate-pulse pointer-events-none" style={{ animationDelay: '2s' }}></div>
+        <div className="float-orb absolute top-[20%] left-[10%] w-[40rem] h-[40rem] bg-primary/10 rounded-full blur-[100px] pointer-events-none"></div>
+        <div className="float-orb-slow absolute bottom-[10%] right-[10%] w-[30rem] h-[30rem] bg-accent/10 rounded-full blur-[80px] pointer-events-none"></div>
       </div>
 
       <div className="container relative z-10 px-4 md:px-6 mx-auto grid lg:grid-cols-2 gap-12 items-center">
@@ -174,8 +176,8 @@ export function Hero() {
       >
         <span className="text-xs font-mono text-muted-foreground uppercase tracking-widest mb-2">Scroll</span>
         <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}
+          animate={reduce ? undefined : { y: [0, 8, 0] }}
+          transition={reduce ? undefined : { repeat: Infinity, duration: 1.5, ease: "easeInOut" }}
         >
           <ArrowDown className="h-5 w-5 text-primary" />
         </motion.div>
