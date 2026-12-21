@@ -7,6 +7,15 @@ export function Education() {
     <section id="experience" className="py-24 bg-secondary/20 relative">
       <div className="container px-4 md:px-6 mx-auto">
         <div className="grid lg:grid-cols-2 gap-16">
+import { Stagger, staggerItem } from "@/components/ui/reveal";
+import { educationData, experienceHighlights } from "@/data/education";
+import { GraduationCap, Briefcase, ChevronRight } from "lucide-react";
+
+export function Education() {
+  return (
+    <section id="experience" className="py-24 bg-secondary/20 relative">
+      <div className="container px-4 md:px-6 mx-auto">
+        <div className="grid lg:grid-cols-2 gap-16">
           
           {/* Experience Highlights */}
           <motion.div
@@ -17,12 +26,12 @@ export function Education() {
           >
             <div className="flex items-center gap-3 mb-10">
               <Briefcase className="w-8 h-8 text-primary" />
-              <h2 className="text-3xl font-bold">Experience Highlights</h2>
+              <h2 className="text-3xl md:text-4xl font-bold tracking-tight">Experience Highlights</h2>
             </div>
             
-            <div className="space-y-8">
+            <Stagger className="space-y-8">
               {experienceHighlights.map((highlight, index) => (
-                <div key={index} className="flex gap-4 group">
+                <motion.div key={index} variants={staggerItem} className="flex gap-4 group">
                   <div className="mt-1">
                     <div className="flex items-center justify-center w-6 h-6 rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                       <ChevronRight className="w-4 h-4" />
@@ -31,9 +40,9 @@ export function Education() {
                   <p className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
                     {highlight}
                   </p>
-                </div>
+                </motion.div>
               ))}
-            </div>
+            </Stagger>
 
             {/* Key metrics */}
             <div className="mt-12 p-6 border border-border rounded-xl bg-card">
@@ -64,12 +73,12 @@ export function Education() {
           >
             <div className="flex items-center gap-3 mb-10">
               <GraduationCap className="w-8 h-8 text-primary" />
-              <h2 className="text-3xl font-bold">Education & Training</h2>
+              <h2 className="text-3xl md:text-4xl font-bold tracking-tight">Education &amp; Training</h2>
             </div>
             
-            <div className="relative border-l border-border/50 ml-4 space-y-12 pb-4">
-              {educationData.map((edu, index) => (
-                <div key={edu.id} className="relative pl-8">
+            <Stagger className="relative border-l border-border/50 ml-4 space-y-12 pb-4" step={0.1}>
+              {educationData.map((edu) => (
+                <motion.div key={edu.id} variants={staggerItem} className="relative pl-8">
                   {/* Timeline dot */}
                   <div className="absolute -left-2 top-1.5 w-4 h-4 rounded-full bg-background border-2 border-primary ring-4 ring-background"></div>
                   
@@ -85,13 +94,13 @@ export function Education() {
                       {edu.details}
                     </p>
                   </div>
-                </div>
+                </motion.div>
               ))}
-            </div>
+            </Stagger>
           </motion.div>
 
         </div>
       </div>
     </section>
   );
-}
+          }
