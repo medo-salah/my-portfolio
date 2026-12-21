@@ -83,7 +83,7 @@ export function About() {
             className="w-full md:w-7/12 lg:w-2/3 md:pt-10"
           >
             <div className="flex items-center gap-4 mb-6">
-              <h2 className="text-3xl md:text-4xl font-bold tracking-tight">About Me</h2>
+              <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-balance">About Me</h2>
               <div className="h-[1px] flex-1 bg-border ml-4"></div>
             </div>
             
@@ -100,7 +100,7 @@ export function About() {
                 </h3>
                 <div className="flex flex-col gap-3">
                   {profileData.languages.map(lang => (
-                    <div key={lang.name} className="flex justify-between items-center border-b border-border/50 pb-2">
+                    <div key={lang.name} className="flex justify-between items-center border-b border-border/50 pb-2 transition-colors duration-200 hover:border-primary/40">
                       <span className="font-medium">{lang.name}</span>
                       <Badge variant="secondary" className="font-normal bg-secondary/50">{lang.proficiency}</Badge>
                     </div>
