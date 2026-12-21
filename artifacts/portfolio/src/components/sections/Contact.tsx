@@ -12,7 +12,7 @@ export function Contact() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="text-4xl font-bold tracking-tight mb-4"
+              className="text-3xl md:text-5xl font-bold tracking-tight text-balance mb-4"
             >
               Let's Build the Future of Data
             </motion.h2>
@@ -34,7 +34,7 @@ export function Contact() {
             >
               <a
                 href={`mailto:${profileData.contact.email}`}
-                className="inline-flex items-center justify-center h-14 px-8 text-lg font-medium bg-primary text-primary-foreground rounded-lg shadow-lg hover:bg-primary/90 transition-colors"
+                className="inline-flex items-center justify-center h-14 px-8 text-lg font-medium bg-primary text-primary-foreground rounded-lg shadow-lg shadow-primary/20 hover:bg-primary/90 hover:shadow-primary/30 transition-all duration-200"
               >
                 <Mail className="mr-2 h-5 w-5" />
                 Say Hello
@@ -44,7 +44,7 @@ export function Contact() {
                 download="Mohamed_Sameh_Resume.pdf"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center justify-center h-14 px-8 text-lg font-medium border border-border bg-background text-foreground rounded-lg hover:bg-secondary transition-colors"
+                className="inline-flex items-center justify-center h-14 px-8 text-lg font-medium border border-border bg-background text-foreground rounded-lg hover:bg-secondary hover:border-primary/30 transition-colors duration-200"
               >
                 <Download className="mr-2 h-5 w-5" />
                 Download CV
