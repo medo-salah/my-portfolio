@@ -37,7 +37,7 @@ export function Skills() {
             transition={{ duration: 0.5 }}
           >
             <span className="text-primary font-mono text-sm tracking-wider uppercase mb-2 block">Technical Arsenal</span>
-            <h2 className="text-3xl md:text-5xl font-bold tracking-tight">Skills & Tools</h2>
+            <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-balance">Skills & Tools</h2>
           </motion.div>
         </div>
 
@@ -53,9 +53,9 @@ export function Skills() {
             
             return (
               <motion.div key={category.category} variants={itemVariants}>
-                <Card className="h-full bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 transition-colors duration-300">
+                <Card className="group lift h-full bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5">
                   <CardHeader className="flex flex-row items-center gap-4 pb-2">
-                    <div className="p-3 bg-primary/10 rounded-lg text-primary">
+                    <div className="p-3 bg-primary/10 rounded-lg text-primary transition-colors duration-200 group-hover:bg-primary/15">
                       <Icon className="w-6 h-6" />
                     </div>
                     <CardTitle className="text-xl">{category.category}</CardTitle>
