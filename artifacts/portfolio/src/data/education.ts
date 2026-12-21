@@ -11,8 +11,8 @@ export const educationData: EducationEntry[] = [
     id: "bsc-cs-ds",
     degree: "B.S. Computer Science — Data Science",
     institution: "Faculty of Computer & Data Science, Alexandria University",
-    details: "GPA: 3.38 / 4.0. Coursework: OOP, Linear Algebra, Calculus, Data Structures, Algorithms, Databases, AI, Cloud Computing, Machine Learning, Web Programming, Operating Systems, Data Mining.",
-    period: "Sep 2022 – Jun 2026 (Expected)",
+    details: "GPA: 3.4807 / 4.00 (Very Good). Coursework: OOP, Linear Algebra, Calculus, Data Structures, Algorithms, Databases, AI, Cloud Computing, Machine Learning, Web Programming, Operating Systems, Data Mining.",
+    period: "Sep 2022 – Jun 2026",
   },
   {
     id: "field-training-iot",
