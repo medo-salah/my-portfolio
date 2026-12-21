@@ -35,39 +35,21 @@ export function Education() {
               ))}
             </div>
 
-            {/* Decorative data viz block */}
+            {/* Key metrics */}
             <div className="mt-12 p-6 border border-border rounded-xl bg-card">
-              <div className="text-sm font-mono text-muted-foreground mb-4">{'<PerformanceMetrics />'}</div>
-              <div className="space-y-4">
-                <div>
-                  <div className="flex justify-between text-sm mb-1">
-                    <span>Data Pipelines Built</span>
-                    <span className="text-primary font-mono">100%</span>
-                  </div>
-                  <div className="h-2 w-full bg-secondary rounded-full overflow-hidden">
-                    <motion.div 
-                      className="h-full bg-primary" 
-                      initial={{ width: 0 }}
-                      whileInView={{ width: "100%" }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 1, delay: 0.5 }}
-                    ></motion.div>
-                  </div>
+              <div className="text-sm font-mono text-muted-foreground mb-4">Performance Metrics</div>
+              <div className="space-y-3">
+                <div className="flex justify-between gap-4 text-sm">
+                  <span className="text-muted-foreground">CGPA</span>
+                  <span className="text-primary font-mono">3.4807 / 4.00</span>
                 </div>
-                <div>
-                  <div className="flex justify-between text-sm mb-1">
-                    <span>Model Optimization</span>
-                    <span className="text-primary font-mono">100%</span>
-                  </div>
-                  <div className="h-2 w-full bg-secondary rounded-full overflow-hidden">
-                    <motion.div 
-                      className="h-full bg-accent" 
-                      initial={{ width: 0 }}
-                      whileInView={{ width: "100%" }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 1, delay: 0.7 }}
-                    ></motion.div>
-                  </div>
+                <div className="flex justify-between gap-4 text-sm">
+                  <span className="text-muted-foreground">Graduated</span>
+                  <span className="text-primary font-mono">2026</span>
+                </div>
+                <div className="flex justify-between gap-4 text-sm">
+                  <span className="text-muted-foreground">Certifications</span>
+                  <span className="text-primary font-mono text-right">AWS AI Practitioner · Cisco CCNA</span>
                 </div>
               </div>
             </div>
