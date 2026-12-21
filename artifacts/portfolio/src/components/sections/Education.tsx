@@ -1,12 +1,4 @@
 import { motion } from "framer-motion";
-import { educationData, experienceHighlights } from "@/data/education";
-import { GraduationCap, Briefcase, ChevronRight } from "lucide-react";
-
-export function Education() {
-  return (
-    <section id="experience" className="py-24 bg-secondary/20 relative">
-      <div className="container px-4 md:px-6 mx-auto">
-        <div className="grid lg:grid-cols-2 gap-16">
 import { Stagger, staggerItem } from "@/components/ui/reveal";
 import { educationData, experienceHighlights } from "@/data/education";
 import { GraduationCap, Briefcase, ChevronRight } from "lucide-react";
@@ -103,4 +95,4 @@ export function Education() {
       </div>
     </section>
   );
-          }
+}
