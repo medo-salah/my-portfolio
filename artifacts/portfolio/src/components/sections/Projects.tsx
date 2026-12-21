@@ -17,7 +17,7 @@ export function Projects() {
     <section id="projects" className="py-24 bg-background relative">
       <div className="container px-4 md:px-6 mx-auto">
         <div className="flex items-center gap-4 mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold tracking-tight">Featured Projects</h2>
+          <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-balance">Featured Projects</h2>
           <div className="h-[1px] flex-1 bg-border ml-4 max-w-[200px]"></div>
         </div>
 
@@ -34,7 +34,7 @@ export function Projects() {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className={index === 0 ? "lg:col-span-2" : ""}
               >
-                <Card className="h-full flex flex-col group hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 border-border overflow-hidden">
+                <Card className="lift h-full flex flex-col group hover:shadow-xl hover:shadow-primary/10 border-border overflow-hidden">
                   {/* Subtle top border highlight on hover */}
                   <div className="h-1 w-full bg-border group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-accent transition-all duration-500"></div>
 
@@ -43,7 +43,7 @@ export function Projects() {
                       <div className="p-3 bg-secondary rounded-xl text-primary group-hover:bg-primary/10 transition-colors">
                         <Icon className="w-8 h-8" />
                       </div>
-                      <Button variant="ghost" size="sm" asChild className="opacity-0 group-hover:opacity-100 transition-opacity hidden sm:flex">
+                      <Button variant="ghost" size="sm" asChild className="opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 focus-visible:opacity-100 transition-opacity hidden sm:flex">
                         <a href={project.githubUrl} target="_blank" rel="noreferrer">
                           View Repo <ArrowUpRight className="ml-1 h-4 w-4" />
                         </a>
